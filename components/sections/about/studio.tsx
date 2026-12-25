@@ -2,7 +2,6 @@ import Image from "next/image"
 import { useState } from "react"
 import { ArrowRight, BriefcaseBusiness, Globe, GraduationCap, Layers, Mail, UserRound } from "lucide-react"
 import { SiDocker, SiFastapi, SiGit, SiLinux, SiNextdotjs, SiNodedotjs, SiPython, SiTensorflow, SiTypescript } from "react-icons/si"
-import type { PortfolioProps } from "../../portfolio"
 import { socialLinks } from "../contact-section"
 import { experiences, educations, skills } from "./about"
 
@@ -19,7 +18,7 @@ const logos = {
   Linux: [SiLinux, "currentColor"],
 } as const
 
-export function Stack() {
+function Stack() {
   return (
     <ul className="stack flex flex-wrap gap-2.5">
       {skills.map(skill => {
@@ -34,7 +33,7 @@ export function Stack() {
   )
 }
 
-export function Bio() {
+function Bio() {
   return (
     <div className="bio">
       <p>I’m a final-year Informatics student from Indonesia. My friends call me Zar, but online I go by <strong>Zex</strong> or <strong>dotcchix</strong>.</p>
@@ -50,7 +49,7 @@ export function Bio() {
   )
 }
 
-export function History() {
+function History() {
   const [education, setEducation] = useState(false)
   return (
     <section className="history">
@@ -76,7 +75,7 @@ export function History() {
   )
 }
 
-export function StudioAbout({ navigate }: Pick<PortfolioProps, "navigate">) {
+export function StudioAbout({ navigate }: { navigate: (section: "projects" | "contact") => void }) {
   return (
     <>
       <section className="hero">
