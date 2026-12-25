@@ -12,7 +12,7 @@ import { Separator } from "@/components/ui/separator"
 import { Mail, Github, Linkedin, Twitter, MessageSquare } from "lucide-react"
 import { FaDiscord, FaSteam } from "react-icons/fa"
 
-const socialLinks = [
+export const socialLinks = [
   {
     icon: Github,
     label: "GitHub",
@@ -29,13 +29,13 @@ const socialLinks = [
     icon: FaDiscord,
     label: "Discord",
     handle: "@dotcchix",
-    url: "https://discord.com/users/732842920889286687", // Replace with actual Discord profile URL
+    url: "https://discord.com/users/732842920889286687",
   },
   {
     icon: FaSteam,
     label: "Steam",
     handle: "notcchix",
-    url: "https://steamcommunity.com/profiles/76561199078162163", // Replace with actual Discord profile URL
+    url: "https://steamcommunity.com/profiles/76561199078162163",
   },
   {
     icon: Twitter,
@@ -55,7 +55,7 @@ export function ContactSection() {
   return (
     <div className="space-y-6">
       {/* Header */}
-      <Card className="border-border/50 bg-card backdrop-blur-sm">
+      <Card className="section-heading border-border/50 bg-card backdrop-blur-sm">
         <CardHeader>
           <CardTitle className="flex items-center gap-2 font-mono text-base text-secondary">
             <MessageSquare className="h-4 w-4" />
@@ -114,19 +114,16 @@ export function ContactSection() {
         </CardHeader>
         <CardContent>
           <Separator className="bg-border/30" />
-          <a
-            href="https://discord.com/users/732842920889286687"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Button
-              type="button"
-              className="w-full gap-2 bg-primary font-mono text-primary-foreground hover:bg-primary/90"
+          <Button asChild className="w-full gap-2 font-mono">
+            <a
+              href={socialLinks.find(social => social.label === "Discord")?.url}
+              target="_blank"
+              rel="noopener noreferrer"
             >
               <FaDiscord className="h-4 w-4" />
               send_message
-            </Button>
-          </a>
+            </a>
+          </Button>
         </CardContent>
       </Card>
     </div>

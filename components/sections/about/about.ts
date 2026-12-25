@@ -1,3 +1,16 @@
+export const skills = [
+  "Python",
+  "TypeScript",
+  "Next.js",
+  "Node.js",
+  "Docker",
+  "Git",
+  "REST API",
+  "FastAPI",
+  "TensorFlow",
+  "Linux",
+] as const
+
 export type ExperienceType = {
   key?: number
   title: string

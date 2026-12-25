@@ -13,7 +13,7 @@ export function HobbiesSection() {
   return (
     <div className="space-y-6">
       {/* Header */}
-      <Card className="border-border/50 bg-card backdrop-blur-sm">
+      <Card className="section-heading border-border/50 bg-card backdrop-blur-sm">
         <CardHeader>
           <CardTitle className="flex items-center gap-2 font-mono text-base text-secondary">
             <Gamepad2 className="h-4 w-4" />
@@ -81,7 +81,7 @@ export function HobbiesSection() {
         </CardContent>
       </Card>
       {/* Hobbies Grid */}
-      <div className="grid gap-4 sm:grid-cols-2">
+      <div className="hobby-list grid gap-4 md:grid-cols-2">
         {hobbies.map((hobby) => {
           const Icon = hobby.icon
           return (

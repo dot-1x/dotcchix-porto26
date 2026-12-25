@@ -25,7 +25,7 @@ interface SidebarProps {
   onSectionChange: (section: SectionId) => void
 }
 
-const sections: {
+export const sections: {
   id: SectionId
   label: string
   icon: React.ComponentType<{ className?: string }>
@@ -42,8 +42,8 @@ export function Sidebar({ activeSection, onSectionChange }: SidebarProps) {
   return (
     <aside
       className={cn(
-        "relative flex flex-col border-r border-border bg-sidebar transition-all duration-300",
-        collapsed ? "w-16" : "w-60",
+        "relative flex shrink-0 flex-col border-r border-border bg-sidebar transition-all duration-300",
+        collapsed ? "w-16" : "w-60 max-sm:absolute max-sm:inset-y-0 max-sm:z-10",
       )}
     >
       {/* Header */}
@@ -86,7 +86,12 @@ export function Sidebar({ activeSection, onSectionChange }: SidebarProps) {
             <Button
               key={section.id}
               variant="ghost"
-              onClick={() => onSectionChange(section.id)}
+              aria-label={section.label}
+              aria-current={isActive ? "page" : undefined}
+              onClick={() => {
+                onSectionChange(section.id)
+                if (window.matchMedia("(max-width: 639px)").matches) setCollapsed(true)
+              }}
               className={cn(
                 "w-full justify-start gap-3 font-mono text-sm transition-all",
                 collapsed && "justify-center px-2",
@@ -132,6 +137,8 @@ export function Sidebar({ activeSection, onSectionChange }: SidebarProps) {
         <Button
           variant="ghost"
           size="sm"
+          aria-label={collapsed ? "Expand sidebar" : "Collapse sidebar"}
+          aria-expanded={!collapsed}
           onClick={() => setCollapsed(!collapsed)}
           className="w-full justify-center text-muted-foreground hover:text-sidebar-foreground"
         >

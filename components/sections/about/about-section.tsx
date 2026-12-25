@@ -11,20 +11,7 @@ import { Separator } from "@/components/ui/separator"
 import { Code2, MapPin, Briefcase, GraduationCap } from "lucide-react"
 import Image from "next/image"
 import type { ExperienceType } from "./about"
-import { experiences, educations } from "./about"
-
-const skills = [
-  "Python",
-  "TypeScript",
-  "Next.js",
-  "Node.js",
-  "Docker",
-  "Git",
-  "REST API",
-  "FastAPI",
-  "TensorFlow",
-  "Linux",
-]
+import { experiences, educations, skills } from "./about"
 
 function ExperienceItem({
   title,
@@ -109,7 +96,7 @@ export function AboutSection() {
             learning specially building my own chatbot using open source models
           </p>
           <p>
-            A little note here, i'm not into frontend development, so this
+            A little note here, I&apos;m not into frontend development, so this
             portfolio was vibe coded with Claude Opus 4.6 with a little code I
             wrote.
           </p>
