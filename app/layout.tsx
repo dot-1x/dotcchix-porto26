@@ -13,31 +13,30 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 })
 
+const title = "Nizar (dotcchix) | Backend Developer & System Administrator"
+const description =
+  "I build backend services with Python and TypeScript and manage Linux servers at a local foundation. Explore my projects and get in touch."
+
 export const metadata: Metadata = {
   metadataBase: new URL("https://dotcchix.dev"),
-  title: "dotcchix || Zex",
-  description:
-    'Zexs personal websites, where you can find about me here. "Assisted" with Claude Opus 4.6 with a little touch from me',
-
+  title,
+  description,
   openGraph: {
-    title: "dotcchix || Zex.",
-    description:
-      'Zexs personal websites, where you can find about me here. "Assisted" with Claude Opus 4.6 with a little touch from me',
+    title,
+    description,
     images: [
       {
         url: "/profile.png",
-        width: 128,
-        height: 128,
-        alt: "dotcchix || Zex.",
+        width: 612,
+        height: 612,
+        alt: "Nizar (dotcchix)",
       },
     ],
   },
-
   twitter: {
     card: "summary",
-    title: "dotcchix || Zex.",
-    description:
-      'Zexs personal websites, where you can find about me here. "Assisted" with Claude Opus 4.6 with a little touch from me',
+    title,
+    description,
     images: ["/profile.png"],
   },
 }

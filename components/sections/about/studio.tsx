@@ -36,8 +36,8 @@ function Stack() {
 function Bio() {
   return (
     <div className="bio">
-      <p>I’m a final-year Informatics student from Indonesia. My friends call me Zar, but online I go by <strong>Zex</strong> or <strong>dotcchix</strong>.</p>
-      <p>Python was my first language. These days I’m using open-source models to build my own chatbot.</p>
+      <p>I currently manage Linux servers at a local foundation. My friends call me Zar, but online I go by <strong>Zex</strong> or <strong>dotcchix</strong>.</p>
+      <p>Python was my first programming language. These days, I use AI agents to help me get things done.</p>
       <div className="mt-5 flex gap-5">
         {socialLinks.slice(0, 3).map(({ label, url, icon: Icon }) => (
           <a key={label} href={url} target="_blank" rel="noopener noreferrer" aria-label={label} title={label}>
@@ -84,8 +84,8 @@ export function StudioAbout({ navigate }: { navigate: (section: "projects" | "co
             <b>&gt;&gt;&gt;</b> print(<span>&quot;Hello, world!&quot;</span>)<i />
           </code>
           <h1>Hi, I’m <span>Nizar</span>.</h1>
-          <h2>Backend Developer <span>&amp;</span> ML Enthusiast</h2>
-          <p>I build backend services and Discord bots with <strong>Python</strong> and <strong>TypeScript</strong>. Lately, I’ve been exploring machine learning.</p>
+          <h2>Backend Developer <span>&amp;</span> System Administrator</h2>
+          <p>I build backend services with <strong>Python</strong> and <strong>TypeScript</strong>. I also work as a system administrator at a local foundation.</p>
           <div className="hero-actions">
             <button onClick={() => navigate("projects")}>View projects <ArrowRight size={18} /></button>
             <button onClick={() => navigate("contact")}><Mail size={17} /> Get in touch</button>
