@@ -13,6 +13,7 @@ type Project = {
   description: string
   tech: string[]
   github?: string
+  liveUrl?: string
 }
 
 const projects: Project[] = [
@@ -33,6 +34,7 @@ const projects: Project[] = [
     description:
       "The official website of Pondok Pesantren Miftahul Huda Al-Azhar Citangkolo. A custom CMS lets staff publish program profiles, photos, and admissions information.",
     tech: ["TypeScript", "Next.js", "Tailwind CSS", "PostgreSQL"],
+    liveUrl: "https://alazharcitangkolo.com/",
   },
   {
     title: "Gonshin",
@@ -40,6 +42,7 @@ const projects: Project[] = [
       "A Genshin Impact profile showcase I rebuilt in Go. Players can explore character builds, team lineups, and endgame results from HoYoLAB.",
     tech: ["Go", "Templ", "HTMX", "Tailwind CSS"],
     github: "https://github.com/dot-1x/gonshin",
+    liveUrl: "https://gonshin.dotcchix.dev/",
   },
   {
     title: "Hoyo-apy",
@@ -90,21 +93,34 @@ export function ProjectsSection() {
                     {project.title}
                   </CardTitle>
                 </div>
-                {project.github ? (
-                  <a
-                    href={project.github}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label={`View ${project.title} on GitHub`}
-                    className="inline-flex items-center gap-1.5 rounded-md border border-primary/30 px-2.5 py-1.5 text-xs font-medium text-primary hover:bg-accent"
-                  >
-                    <Github size={14} /> GitHub <ArrowUpRight size={14} />
-                  </a>
-                ) : (
-                  <Badge variant="outline" className="gap-1.5 rounded-md px-2.5 py-1.5 text-muted-foreground">
-                    <LockKeyhole /> Private
-                  </Badge>
-                )}
+                <div className="flex flex-wrap items-center gap-2">
+                  {project.github ? (
+                    <a
+                      href={project.github}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label={`View ${project.title} on GitHub`}
+                      className="inline-flex items-center gap-1.5 rounded-md border border-primary/30 px-2.5 py-1.5 text-xs font-medium text-primary hover:bg-accent"
+                    >
+                      <Github size={14} /> GitHub <ArrowUpRight size={14} />
+                    </a>
+                  ) : (
+                    <Badge variant="outline" title="Private repository" className="gap-1.5 rounded-md px-2.5 py-1.5 text-muted-foreground">
+                      <LockKeyhole /> Private
+                    </Badge>
+                  )}
+                  {project.liveUrl && (
+                    <a
+                      href={project.liveUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label={`View ${project.title} live`}
+                      className="inline-flex items-center gap-1.5 rounded-md border border-transparent bg-primary/15 px-2.5 py-1.5 text-xs font-medium text-primary hover:bg-primary/25"
+                    >
+                      Live <ArrowUpRight size={14} />
+                    </a>
+                  )}
+                </div>
               </div>
             </CardHeader>
             <CardContent className="flex flex-1 flex-col justify-between gap-4">
