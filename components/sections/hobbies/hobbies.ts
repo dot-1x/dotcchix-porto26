@@ -69,9 +69,8 @@ export const hobbies: Hobby[] = [
     icon: Gamepad2,
     title: "Gaming",
     description:
-      "Casual gamer who enjoys casual games. Currently i'm playing Genshin Impact, Honkai: Star Rail, Endfield, CS2 Zombie Escape. \
-      Tho I have several AAA games, but I don't really play them no more, only sometimes I play them when I'm bored.",
-    tags: ["RPG", "Casual", "FPS"],
+      "I just play Genshin Impact, Arknights, and CS2. That’s pretty much it.",
+    tags: ["RPG", "Strategy", "FPS"],
   },
   {
     icon: Music,
