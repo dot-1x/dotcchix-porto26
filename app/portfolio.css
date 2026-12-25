@@ -57,15 +57,12 @@
 .portfolio main:has(.hero) { padding-top: 0; }
 .hero {
   display: grid;
-  grid-template-columns: 1.1fr 1fr;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
   align-items: center;
   gap: 3%;
   padding-block: clamp(60px, 6vw, 94px);
 }
-.greeting { display: flex; align-items: center; color: #e0caff; font-size: 16px; }
-.greeting b { color: var(--primary); margin-right: 10px; }
-.greeting span { color: #88dfbc; }
-.greeting i { margin-left: 6px; width: 8px; height: 17px; background: var(--primary); }
+.hero:has([data-paused]) * { animation-play-state: paused; }
 .hero h1 {
   margin-block: 17px 14px;
   font-weight: 700;
@@ -160,8 +157,8 @@
   .topbar nav button[aria-current]::after { bottom: -1px; }
   .brand { font-size: 17px; gap: 7px; }
   .brand svg { width: 23px; }
-  .hero, .studio-info { grid-template-columns: 1fr; gap: 36px; }
-  .hero { padding-block: 44px 30px; }
+  .hero, .studio-info { grid-template-columns: minmax(0, 1fr); gap: 36px; }
+  .hero { padding-block: 60px 30px; }
   .hero-actions { gap: 10px; margin-top: 22px; }
   .hero-actions button { padding: 12px 14px; font-size: 14px; gap: 7px; }
   .hero h1 { font-size: clamp(46px, 13.5vw, 68px); }

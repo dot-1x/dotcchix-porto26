@@ -3,6 +3,7 @@ import { ArrowRight, BriefcaseBusiness, Globe, GraduationCap, Layers, Mail, User
 import { SiDocker, SiFastapi, SiGit, SiLinux, SiNextdotjs, SiNodedotjs, SiPython, SiTensorflow, SiTypescript } from "react-icons/si"
 import { socialLinks } from "../contact-section"
 import { experiences, educations, skills } from "./about"
+import { Greeting } from "./greeting"
 import { PixelDesk } from "./pixel-desk"
 
 const logos = {
@@ -80,9 +81,7 @@ export function StudioAbout({ navigate }: { navigate: (section: "projects" | "co
     <>
       <section className="hero">
         <div>
-          <code className="greeting">
-            <b>&gt;&gt;&gt;</b> print(<span>&quot;Hello, world!&quot;</span>)<i />
-          </code>
+          <Greeting />
           <h1>Hi, I’m <span>Nizar</span>.</h1>
           <h2>Backend Developer <span>&amp;</span> System Administrator</h2>
           <p>I build backend services with <strong>Python</strong> and <strong>TypeScript</strong>. I also work as a system administrator at a local foundation.</p>

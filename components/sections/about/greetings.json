@@ -1,0 +1,40 @@
+[
+  {
+    "code": "print(\"Hello, world!\")",
+    "output": "Hello, world!"
+  },
+  {
+    "code": "NAME: str = \"Zex.\"\nprint(NAME)",
+    "output": "Zex."
+  },
+  {
+    "code": "NAME: str = \"dotcchix\"\nprint(NAME)",
+    "output": "dotcchix"
+  },
+  {
+    "code": "UIDS: dict[str, str] = {\n    \"genshin\": \"824677421\",\n    \"starrail\": \"803186957\",\n    \"arknights\": \"Zex#4386\"\n}\nfor game, uid in UIDS.items():\n    print(f\"{game}: {uid}\")",
+    "output": "genshin: 824677421\nstarrail: 803186957\narknights: Zex#4386"
+  },
+  {
+    "code": "from datetime import datetime\n\ndef daily():\n    wake_up: int = 5\n    tasks: list[str] = [\"work\", \"genshin\", \"ngaji\", \"sleep\"]\n    current_time: int = datetime.now().hour\n    if wake_up <= current_time <= 20:\n        for task in tasks:\n            print(task)\n\ndaily()",
+    "output": "work\ngenshin\nngaji\nsleep",
+    "hours": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ]
+  }
+]
