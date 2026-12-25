@@ -124,7 +124,7 @@ export function ProjectsSection() {
               </div>
             </CardHeader>
             <CardContent className="flex flex-1 flex-col justify-between gap-4">
-              <p className="text-xs text-muted-foreground leading-relaxed">
+              <p className="text-xs leading-relaxed">
                 {project.description}
               </p>
 

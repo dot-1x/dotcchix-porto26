@@ -44,7 +44,7 @@ export function HobbiesSection() {
                 className="flex items-start gap-2 rounded-md border border-border/30 bg-muted/30 px-3 py-2"
               >
                 <Icon className="mt-0.5 h-3.5 w-3.5 shrink-0 text-primary" />
-                <p className="font-mono text-xs text-muted-foreground">
+                <p className="font-mono text-xs">
                   <span className="text-secondary">{spec.label}:</span>{" "}
                   {spec.value}
                 </p>
@@ -71,7 +71,7 @@ export function HobbiesSection() {
                 className="flex items-start gap-2 rounded-md border border-border/30 bg-muted/30 px-3 py-2"
               >
                 <Icon className="mt-0.5 h-3.5 w-3.5 shrink-0 text-primary" />
-                <p className="font-mono text-xs text-muted-foreground">
+                <p className="font-mono text-xs">
                   <span className="text-secondary">{spec.label}:</span>{" "}
                   {spec.value}
                 </p>
@@ -98,7 +98,7 @@ export function HobbiesSection() {
                 </CardTitle>
               </CardHeader>
               <CardContent className="space-y-3">
-                <p className="text-xs text-muted-foreground leading-relaxed">
+                <p className="text-xs leading-relaxed">
                   {hobby.description}
                 </p>
                 <div className="flex flex-wrap gap-1.5">

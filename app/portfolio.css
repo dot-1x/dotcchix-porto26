@@ -74,11 +74,11 @@
 .hero h2 { font-size: clamp(18px, 1.9vw, 25px); text-wrap: balance; font-weight: 500; letter-spacing: -.032em; }
 .hero p, .bio p, .history p {
   line-height: 1.72;
-  color: var(--muted-foreground);
+  color: var(--foreground);
   text-wrap: pretty;
 }
 .hero p { max-width: 475px; font-size: 17px; margin-top: 18px; }
-.hero strong, .bio strong { color: var(--foreground); font-weight: 500; }
+.portfolio strong { color: var(--primary); font-weight: 500; }
 .hero-actions { display: flex; gap: 14px; margin-top: 30px; }
 .hero-actions button {
   display: flex;
@@ -124,6 +124,7 @@
 .history small { margin-left: auto; text-align: right; color: var(--muted-foreground); }
 .history p, .history strong { display: block; margin-top: 12px; max-width: 75ch; font-size: 15px; }
 .portfolio [data-slot="card"] { border-color: var(--border); }
+.portfolio [data-slot="card-description"] { color: var(--foreground); }
 .portfolio [data-slot="card-content"] p { font-size: 14px; line-height: 1.65; }
 .portfolio .project-list [data-variant="secondary"] {
   color: var(--secondary);
