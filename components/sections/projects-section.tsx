@@ -6,66 +6,56 @@ import {
   CardTitle,
 } from "@/components/ui/card"
 import { Badge } from "@/components/ui/badge"
-import { FolderGit2 } from "lucide-react"
+import { ArrowUpRight, FolderGit2, Github, LockKeyhole } from "lucide-react"
 
-const projects = [
+type Project = {
+  title: string
+  description: string
+  tech: string[]
+  github?: string
+}
+
+const projects: Project[] = [
   {
-    title: "SIAKAD PPMAC",
+    title: "SALAM!",
     description:
-      "A Next.js dashboard for managing student records, teachers, courses, and school schedules.",
+      "A management system for Islamic boarding schools. Staff can manage student records, track attendance, and organize grades and exams across institutions.",
     tech: ["TypeScript", "Next.js", "Prisma", "PostgreSQL"],
-    status: "wip",
   },
   {
-    title: "Sedayu Vibes",
+    title: "SALAM! PSB",
     description:
-      "A village website I built for my campus community service program. It brings local news, population data, and public services together.",
-    tech: ["TypeScript", "Next.js", "Prisma"],
-    status: "completed",
+      "An admissions portal for new students at Citangkolo. Families can register and track applications while staff verify documents and manage enrollment quotas.",
+    tech: ["TypeScript", "Next.js", "Prisma", "PostgreSQL"],
   },
   {
-    title: "NHTools",
+    title: "Citangkolo",
     description:
-      "A deploy attribute calculator and ninja database for players of Ninja Heroes: New Era.",
-    tech: ["TypeScript", "Next.js", "Tailwind CSS"],
-    status: "archived",
+      "The official website of Pondok Pesantren Miftahul Huda Al-Azhar Citangkolo. A custom CMS lets staff publish program profiles, photos, and admissions information.",
+    tech: ["TypeScript", "Next.js", "Tailwind CSS", "PostgreSQL"],
   },
   {
-    title: "NH Socket Bot",
+    title: "Gonshin",
     description:
-      "A Python command-line tool that uses WebSocket to automate farming and daily tasks in Ninja Heroes.",
-    tech: ["Python", "WebSocket", "httpx"],
-    status: "completed",
+      "A Genshin Impact profile showcase I rebuilt in Go. Players can explore character builds, team lineups, and endgame results from HoYoLAB.",
+    tech: ["Go", "Templ", "HTMX", "Tailwind CSS"],
+    github: "https://github.com/dot-1x/gonshin",
   },
   {
-    title: "NH Cord",
+    title: "Hoyo-apy",
     description:
-      "A Discord bot that helps manage the Ninja Heroes community server and runs minigames with in-game rewards.",
-    tech: ["Python", "Py-Cord"],
-    status: "archived",
+      "A REST API for Genshin Impact and Honkai: Star Rail profiles. Scheduled background jobs refresh cached HoYoLAB data so requests can read it directly.",
+    tech: ["Python", "FastAPI", "HTTPX", "APScheduler"],
+    github: "https://github.com/dot-1x/hoyo-apy",
   },
   {
-    title: "Sourcepawn CS:GO Mako Plugin",
+    title: "Ninja Heroes Automation",
     description:
-      "A CS:GO Zombie Escape plugin that lets players select a stage after Extreme2 on FFVII Mako Reactor V5.",
-    tech: ["SourcePawn"],
-    status: "archived",
+      "A Python tool that claims daily event rewards in Ninja Heroes and optionally sends notifications through Discord or Telegram.",
+    tech: ["Python", "Discord", "Telegram"],
+    github: "https://github.com/dot-1x/nh_income",
   },
 ]
-
-const statusColors: Record<string, string> = {
-  active: "bg-green-500/10 text-green-400 border-green-500/30",
-  completed: "bg-primary/10 text-primary border-primary/30",
-  wip: "bg-secondary/10 text-secondary border-secondary/30",
-  archived: "bg-muted/10 text-muted-foreground border-muted/30",
-}
-
-const statusLabels: Record<string, string> = {
-  active: "Active",
-  completed: "Completed",
-  wip: "WIP",
-  archived: "Archived",
-}
 
 export function ProjectsSection() {
   return (
@@ -100,12 +90,21 @@ export function ProjectsSection() {
                     {project.title}
                   </CardTitle>
                 </div>
-                <Badge
-                  variant="outline"
-                  className={`text-[10px] ${statusColors[project.status]}`}
-                >
-                  {statusLabels[project.status]}
-                </Badge>
+                {project.github ? (
+                  <a
+                    href={project.github}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label={`View ${project.title} on GitHub`}
+                    className="inline-flex items-center gap-1.5 rounded-md border border-primary/30 px-2.5 py-1.5 text-xs font-medium text-primary hover:bg-accent"
+                  >
+                    <Github size={14} /> GitHub <ArrowUpRight size={14} />
+                  </a>
+                ) : (
+                  <Badge variant="outline" className="gap-1.5 rounded-md px-2.5 py-1.5 text-muted-foreground">
+                    <LockKeyhole /> Private
+                  </Badge>
+                )}
               </div>
             </CardHeader>
             <CardContent className="flex flex-1 flex-col justify-between gap-4">
