@@ -1,0 +1,51 @@
+.desk {
+  position: relative;
+  background: radial-gradient(ellipse closest-side, #7d3dd836, transparent);
+}
+
+.desk img { width: 100%; }
+.desk svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  overflow: visible;
+  pointer-events: none;
+}
+
+.sleep { animation: drift 3.6s steps(12) infinite; }
+.sleep + .sleep { animation-delay: -1.8s; }
+@keyframes drift {
+  0% { transform: translate(0, 0) scale(.48); opacity: 0; }
+  20%, 72% { opacity: 1; }
+  55% { transform: translate(-52px, -89px) scale(.8); }
+  100% { transform: translate(-132px, -146px) scale(1.1); opacity: 0; }
+}
+
+.star { animation: sparkle 3.6s steps(5) infinite; }
+g:nth-child(2) > .star { animation-delay: -2.4s; }
+g:nth-child(3) > .star { animation-delay: -1.2s; }
+@keyframes sparkle {
+  0%, 38%, 100% { transform: scale(.2); opacity: 0; }
+  18% { transform: scale(1.32); opacity: 1; }
+}
+
+.steam { animation: rise 2.4s steps(9) infinite; }
+.steam + .steam { animation-delay: -1.2s; }
+@keyframes rise {
+  0% { transform: translateY(30px); opacity: 0; }
+  32% { opacity: .85; }
+  100% { transform: translate(-64px, -32px); opacity: 0; }
+}
+
+.cursor { animation: blink 1.1s steps(1) infinite; }
+.led { animation: blink 2.2s steps(1) infinite; }
+@keyframes blink {
+  50% { opacity: 0; }
+}
+
+@media (max-width: 760px) {
+  .desk { width: 92%; max-width: 390px; margin-inline: auto; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .desk svg { display: none; }
+}

@@ -1,9 +1,9 @@
-import Image from "next/image"
 import { useState } from "react"
 import { ArrowRight, BriefcaseBusiness, Globe, GraduationCap, Layers, Mail, UserRound } from "lucide-react"
 import { SiDocker, SiFastapi, SiGit, SiLinux, SiNextdotjs, SiNodedotjs, SiPython, SiTensorflow, SiTypescript } from "react-icons/si"
 import { socialLinks } from "../contact-section"
 import { experiences, educations, skills } from "./about"
+import { PixelDesk } from "./pixel-desk"
 
 const logos = {
   Python: [SiPython, "#ffda61"],
@@ -91,7 +91,7 @@ export function StudioAbout({ navigate }: { navigate: (section: "projects" | "co
             <button onClick={() => navigate("contact")}><Mail size={17} /> Get in touch</button>
           </div>
         </div>
-        <Image src="/pystudio.webp" width={1536} height={1024} alt="A pixel cat napping on a lavender computer running Python" unoptimized priority />
+        <PixelDesk />
       </section>
       <div className="studio-info">
         <section>
