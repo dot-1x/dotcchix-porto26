@@ -18,6 +18,7 @@ const description =
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://dotcchix.dev"),
+  generator: "6.3 Astra",
   title,
   description,
   openGraph: {

@@ -47,7 +47,7 @@ export function Portfolio() {
       </main>
       <footer className="portfolio-width flex flex-wrap justify-between gap-2 border-t py-6 font-mono text-xs text-muted-foreground">
         <span>© 2026 dotcchix</span>
-        <span># built with Claude Opus 4.6</span>
+        <span>Built by 6.3 Astra</span>
       </footer>
     </div>
   )
