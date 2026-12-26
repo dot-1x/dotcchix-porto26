@@ -2,7 +2,7 @@ export const skills = [
   "Python",
   "TypeScript",
   "Next.js",
-  "Node.js",
+  "Bun",
   "Docker",
   "Git",
   "REST API",

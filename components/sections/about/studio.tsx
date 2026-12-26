@@ -1,6 +1,6 @@
 import { useState } from "react"
 import { ArrowRight, BriefcaseBusiness, Globe, GraduationCap, Layers, Mail, UserRound } from "lucide-react"
-import { SiDocker, SiFastapi, SiGit, SiLinux, SiNextdotjs, SiNodedotjs, SiPython, SiTensorflow, SiTypescript } from "react-icons/si"
+import { SiBun, SiDocker, SiFastapi, SiGit, SiLinux, SiNextdotjs, SiPython, SiTensorflow, SiTypescript } from "react-icons/si"
 import { socialLinks } from "../contact-section"
 import { experiences, educations, skills } from "./about"
 import { Greeting } from "./greeting"
@@ -10,7 +10,7 @@ const logos = {
   Python: [SiPython, "#ffda61"],
   TypeScript: [SiTypescript, "#539fff"],
   "Next.js": [SiNextdotjs, "currentColor"],
-  "Node.js": [SiNodedotjs, "#82c655"],
+  Bun: [SiBun, "currentColor"],
   Docker: [SiDocker, "#39a6ff"],
   Git: [SiGit, "#f47153"],
   "REST API": [Globe, "#bca2ff"],
