@@ -45,6 +45,14 @@ const projects: Project[] = [
     liveUrl: "https://gonshin.dotcchix.dev/",
   },
   {
+    title: "Sulikalk",
+    description:
+      "A Genshin Impact character guide based on Panduan Suli's spreadsheets. Players can compare weapons, artifact sets, and constellations and see how much damage each team deals.",
+    tech: ["TypeScript", "Next.js", "Tailwind CSS", "shadcn/ui"],
+    github: "https://github.com/dot-1x/sulikalk",
+    liveUrl: "https://sulicalcs.dotcchix.dev/",
+  },
+  {
     title: "Hoyo-apy",
     description:
       "A REST API for Genshin Impact and Honkai: Star Rail profiles. Scheduled background jobs refresh cached HoYoLAB data so requests can read it directly.",
